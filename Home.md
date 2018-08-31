@@ -1,4 +1,6 @@
 Welcome to the Testing_Repo wiki!
 
-Environment:
+HW Environment:
+ - JTAG ICE 1
+ - atmega128
 
